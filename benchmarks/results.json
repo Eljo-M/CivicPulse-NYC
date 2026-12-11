@@ -1,0 +1,66 @@
+{
+  "benchmark_date_utc": "2026-12-11T06:01:03.000030+00:00",
+  "environment": {
+    "python_version": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36",
+    "machine": "x86_64"
+  },
+  "ingestion": {
+    "batch_10k": {
+      "target_records": 10000,
+      "raw_input_records": 10275,
+      "unique_records_ingested": 10000,
+      "deduplicated_records": 275,
+      "elapsed_seconds": 0.1705,
+      "throughput_records_per_sec": 60247.5
+    },
+    "batch_50k": {
+      "target_records": 50000,
+      "raw_input_records": 51375,
+      "unique_records_ingested": 50000,
+      "deduplicated_records": 1375,
+      "elapsed_seconds": 0.8428,
+      "throughput_records_per_sec": 60960.2
+    }
+  },
+  "pii_redaction": {
+    "records_scanned": 10000,
+    "total_redactions_applied": 27905,
+    "batch_elapsed_ms": 550.41,
+    "throughput_records_per_sec": 18168.4,
+    "per_record_p50_us": 54.06,
+    "per_record_p95_us": 65.35
+  },
+  "analytics_queries_on_10k_db": {
+    "list_service_requests_paginated": {
+      "iterations": 40,
+      "p50_ms": 2.313,
+      "p95_ms": 2.436,
+      "mean_ms": 2.287
+    },
+    "district_hotspots_staten_island": {
+      "iterations": 25,
+      "p50_ms": 22.891,
+      "p95_ms": 30.538,
+      "mean_ms": 23.695
+    },
+    "chronic_building_clusters_all": {
+      "iterations": 25,
+      "p50_ms": 31.304,
+      "p95_ms": 39.333,
+      "mean_ms": 32.678
+    },
+    "mta_corridor_reliability_all": {
+      "iterations": 25,
+      "p50_ms": 6.713,
+      "p95_ms": 6.921,
+      "mean_ms": 6.968
+    },
+    "nonprofit_triage_queue_si": {
+      "iterations": 20,
+      "p50_ms": 45.503,
+      "p95_ms": 54.698,
+      "mean_ms": 47.406
+    }
+  }
+}
